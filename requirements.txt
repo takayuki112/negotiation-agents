@@ -1,0 +1,10 @@
+fastapi==0.115.6
+uvicorn==0.34.0
+pydantic==2.10.4
+numpy==2.2.1
+scipy==1.15.0
+scikit-learn==1.6.1
+textblob==0.18.0
+nltk==3.9.1
+python-dateutil==2.9.0
+uuid7==0.1.0
